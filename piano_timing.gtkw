@@ -1,0 +1,60 @@
+[*]
+[*] GTKWave Save File — iCE40HX1K Piano FPGA Timing Diagram
+[*] Project : FPGA-based Rotary Encoder Piano (12 MHz, iCE40HX1K)
+[*] Paper   : Timing Analysis Section
+[*]
+[dumpfile] "piano_timing.vcd"
+[dumpfile_mtime] "Sat May  9 20:00:00 2026"
+[dumpfile_size] 0
+[savefile] "piano_timing.gtkw"
+[timestart] 0
+[size] 1600 900
+[pos] 0 0
+*1.000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] timing_tb.
+[sst_width] 240
+[signals_width] 260
+[sst_expanded] 1
+[sst_vpaned_height] 338
+@28
+-System Clock (12 MHz)
+@28
+timing_tb.clk
+@28
+-
+-Encoder Interface
+@28
+timing_tb.enc_ch_a
+@28
+timing_tb.enc_ch_b
+@28
+timing_tb.enc_sw
+@28
+-
+-Debounced / Internal Signals
+@28
+timing_tb.dut.enc_a_debounced
+@28
+timing_tb.dut.enc_b_debounced
+@28
+timing_tb.dut.enc_a_last
+@22
+timing_tb.dut.note_index[3:0]
+@28
+-
+-Note Selection
+@22
+timing_tb.dut.current_note_period[31:0]
+@28
+timing_tb.dut.playing
+@28
+-
+-Audio Output
+@28
+timing_tb.audio_l
+@28
+timing_tb.audio_r
+@28
+-
+[pattern_trace] 1
+[pattern_trace] 0
